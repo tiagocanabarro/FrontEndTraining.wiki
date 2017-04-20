@@ -7,13 +7,15 @@
 2. [Developers Ramp Up](Developers-Ramp-up)
 3. [Vision & Scope](Vision-and-Scope)
 4. [Development Process](Development-Process)
+5. [Casa](Home)
+6. [OI](Developers-Ramp-Up)
 
 
 ## Development Guide
 
 1. [Contributing](Contributing)
 2. [Development Pipeline](Development-Pipeline)
-3. [Quality Assurancer](Quality Assurance)
+3. [Quality Assurance](Quality Assurancer)
 4. [Environment Setup](Environment-Setup)
 5. [Versioning](Versioning)
 
