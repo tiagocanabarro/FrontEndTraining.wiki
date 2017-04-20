@@ -13,7 +13,7 @@
 
 1. [Contributing](Contributing)
 2. [Development Pipeline](Development-Pipeline)
-3. [Quality Assurance](Quality Assurance)
+3. [Quality Assurancer](Quality Assurance)
 4. [Environment Setup](Environment-Setup)
 5. [Versioning](Versioning)
 
